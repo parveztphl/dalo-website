@@ -956,6 +956,6 @@ export const pagesConfig = {
 
   contact: {
     mapEmbedUrl:
-      "https://www.google.com/maps?q=The+Premium+Homes+Ltd,+Land+View+Commercial+Center,+28+Gulshan+North+C/A,+Dhaka+1212&z=17&output=embed",
+      "https://www.google.com/maps?q=12+Kemal+Ataturk+Ave,+Dhaka+1212&z=17&output=embed",
   },
 } as const;

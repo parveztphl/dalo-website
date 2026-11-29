@@ -36,8 +36,8 @@ export const siteConfig = {
     phoneHref: "tel:+8801700550194",
     email: "hello@dalo.energy",
     emailHref: "mailto:hello@dalo.energy",
-    address:
-      "Land View Commercial Center, 9th Floor, 28 Gulshan North C/A, 28 DIT Road, Dhaka 1212",
+    address: "১২ Kemal Ataturk Ave, Dhaka 1212",
+    officeHours: "Saturday – Thursday, 9:30 AM – 6:30 PM",
     copyright: `Copyright © ${new Date().getFullYear()} dalo. All Rights Reserved.`,
     socials: [
       { label: "Facebook", href: "https://facebook.com" },
@@ -386,7 +386,7 @@ export const siteConfig = {
     plans: [
       {
         name: "Basic Solar Plan",
-        price: "$599",
+        price: "BDT 599",
         period: "/Monthly",
         description:
           "Smart entry-level rooftop solar package built to offset everyday household power.",
@@ -403,7 +403,7 @@ export const siteConfig = {
       },
       {
         name: "Standard Solar Plan",
-        price: "$799",
+        price: "BDT 799",
         period: "/Monthly",
         description:
           "Balanced high-output solar + hybrid inverter setup for growing families and EV charging.",
@@ -420,7 +420,7 @@ export const siteConfig = {
       },
       {
         name: "Premium Solar Plan",
-        price: "$1,199",
+        price: "BDT 1,199",
         period: "/Monthly",
         description:
           "Complete energy independence with lithium battery storage and 24/7 backup protection.",

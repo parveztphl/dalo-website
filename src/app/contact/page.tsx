@@ -83,7 +83,7 @@ export default function ContactPage() {
               </div>
 
               <div className="mt-10 border-t border-[var(--brand-border-dark)] pt-6 text-xs text-white/60">
-                Office Hours: Saturday – Thursday, 9:00 AM – 6:00 PM
+                Office Hours: {company.officeHours}
               </div>
             </div>
 
