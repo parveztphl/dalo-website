@@ -8,7 +8,7 @@
 
 export const siteConfig = {
   seo: {
-    siteUrl: "https://dalo.energy",
+    siteUrl: "https://dalobd.com",
     title: "Dalo — Smart Solar & Renewable Energy Solutions",
     titleTemplate: "%s | Dalo Solar",
     description:
@@ -34,8 +34,8 @@ export const siteConfig = {
     tagline: "Powering homes and businesses with clean, reliable solar energy.",
     phone: "+880 1700-550194",
     phoneHref: "tel:+8801700550194",
-    email: "hello@dalo.energy",
-    emailHref: "mailto:hello@dalo.energy",
+    email: "info@dalobd.com",
+    emailHref: "mailto:info@dalobd.com",
     address: "12 Kemal Ataturk Ave, Dhaka 1212",
     officeHours: "Saturday – Thursday, 9:30 AM – 6:30 PM",
     copyright: `Copyright © ${new Date().getFullYear()} Dalo. All Rights Reserved.`,
