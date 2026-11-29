@@ -9,12 +9,12 @@
 export const siteConfig = {
   seo: {
     siteUrl: "https://dalo.energy",
-    title: "dalo — Smart Solar & Renewable Energy Solutions",
-    titleTemplate: "%s | dalo Solar",
+    title: "Dalo — Smart Solar & Renewable Energy Solutions",
+    titleTemplate: "%s | Dalo Solar",
     description:
-      "dalo delivers reliable residential, commercial, and industrial solar power systems, battery storage, and end-to-end installation engineered for maximum savings.",
+      "Dalo delivers reliable residential, commercial, and industrial solar power systems, battery storage, and end-to-end installation engineered for maximum savings.",
     keywords: [
-      "dalo solar",
+      "Dalo solar",
       "solar energy solutions",
       "residential solar panels",
       "commercial solar installation",
@@ -29,16 +29,16 @@ export const siteConfig = {
   },
 
   company: {
-    name: "dalo",
-    legalName: "dalo Renewable Energy Ltd.",
+    name: "Dalo",
+    legalName: "Dalo Renewable Energy Ltd.",
     tagline: "Powering homes and businesses with clean, reliable solar energy.",
     phone: "+880 1700-550194",
     phoneHref: "tel:+8801700550194",
     email: "hello@dalo.energy",
     emailHref: "mailto:hello@dalo.energy",
-    address: "১২ Kemal Ataturk Ave, Dhaka 1212",
+    address: "12 Kemal Ataturk Ave, Dhaka 1212",
     officeHours: "Saturday – Thursday, 9:30 AM – 6:30 PM",
-    copyright: `Copyright © ${new Date().getFullYear()} dalo. All Rights Reserved.`,
+    copyright: `Copyright © ${new Date().getFullYear()} Dalo. All Rights Reserved.`,
     socials: [
       { label: "Facebook", href: "https://facebook.com" },
       { label: "X", href: "https://x.com" },
@@ -52,15 +52,33 @@ export const siteConfig = {
    */
   sections: {
     hero: true,
+    partners: false,
     about: true,
     services: true,
     metrics: true,
     howItWorks: true,
     impact: true,
+    featuredProjects: true,
+    calculator: true,
     pricing: true,
     testimonials: true,
     faq: true,
     blogs: true,
+    finalCta: true,
+  },
+
+  partners: {
+    label: "Engineered with Tier-1 Global Solar Technology & Standards",
+    items: [
+      { name: "LONGi Solar", tag: "Tier-1 Modules" },
+      { name: "JinkoSolar", tag: "N-Type Cells" },
+      { name: "Huawei FusionSolar", tag: "Smart Inverters" },
+      { name: "Sungrow Power", tag: "Hybrid Storage" },
+      { name: "JA Solar", tag: "High Efficiency" },
+      { name: "IEC 61215", tag: "Safety Certified" },
+      { name: "ISO 9001", tag: "Quality Assured" },
+      { name: "SREDA Aligned", tag: "Net-Metering Ready" },
+    ],
   },
 
   nav: {
@@ -110,7 +128,7 @@ export const siteConfig = {
     },
     heroEngineers: {
       src: "/images/hero/hero-engineers.png",
-      alt: "dalo South Asian solar engineers collaborating with a digital tablet",
+      alt: "Dalo South Asian solar engineers collaborating with a digital tablet",
     },
     quickHighlights: [
       { value: "25-Yr", label: "Performance Warranty" },
@@ -139,10 +157,10 @@ export const siteConfig = {
     },
     centerImage: {
       src: "/images/people/engineers-inspecting.jpg",
-      alt: "dalo Asian solar engineers inspecting commercial photovoltaic panels",
+      alt: "Dalo Asian solar engineers inspecting commercial photovoltaic panels",
     },
     description:
-      "At dalo, we combine tier-1 photovoltaic technology with precision engineering to make clean solar power effortless, transparent, and financially rewarding from day one.",
+      "At Dalo, we combine tier-1 photovoltaic technology with precision engineering to make clean solar power effortless, transparent, and financially rewarding from day one.",
     cta: {
       label: "More About Us",
       href: "/about",
@@ -170,12 +188,12 @@ export const siteConfig = {
 
   whyChooseUs: {
     eyebrow: "Why Choose Us",
-    heading: "Why homes and industries trust dalo solar",
+    heading: "Why homes and industries trust Dalo solar",
     description:
       "We combine bankable tier-1 photovoltaic hardware, certified local engineering, and transparent performance guarantees so your investment pays off for decades.",
     image: {
       src: "/images/people/about-solar-team.jpg",
-      alt: "dalo South Asian solar project engineer reviewing clean energy plans",
+      alt: "Dalo South Asian solar project engineer reviewing clean energy plans",
     },
     badge: {
       value: "99.4%",
@@ -257,7 +275,7 @@ export const siteConfig = {
     eyebrow: "What We Do",
     heading: "Providing end-to-end solar power solutions",
     description:
-      "From feasibility audits and custom 3D shading analysis to grid interconnection and proactive maintenance, dalo handles every stage under one roof.",
+      "From feasibility audits and custom 3D shading analysis to grid interconnection and proactive maintenance, Dalo handles every stage under one roof.",
     cta: {
       label: "Explore Projects",
       href: "/projects",
@@ -358,7 +376,7 @@ export const siteConfig = {
     eyebrow: "Our Impact",
     heading: "Proven results from years of solar expertise",
     description:
-      "Every dalo installation is tracked for real-world generation efficiency, carbon offset, and long-term return on investment across residential and industrial grids.",
+      "Every Dalo installation is tracked for real-world generation efficiency, carbon offset, and long-term return on investment across residential and industrial grids.",
     bars: [
       { label: "Site Assessment & Yield Accuracy", percentage: 96 },
       { label: "On-Time Installation & Grid Approval", percentage: 92 },
@@ -450,7 +468,7 @@ export const siteConfig = {
       {
         title: "Reliable And Professional Team",
         quote:
-          "dalo handled our entire commercial rooftop transition ahead of schedule. Our daytime electricity bills dropped by 58% within the very first billing cycle.",
+          "Dalo handled our entire commercial rooftop transition ahead of schedule. Our daytime electricity bills dropped by 58% within the very first billing cycle.",
         name: "Farhana Kabir",
         role: "Operations Director, Commercial Client",
         avatar: "/images/people/client-1.jpg",
@@ -466,7 +484,7 @@ export const siteConfig = {
       {
         title: "Clean Design & Real Savings",
         quote:
-          "Our home system looks sleek on the roof and powered us right through two neighborhood grid outages thanks to the dalo battery storage unit.",
+          "Our home system looks sleek on the roof and powered us right through two neighborhood grid outages thanks to the Dalo battery storage unit.",
         name: "Nabila Chowdhury",
         role: "Residential Homeowner",
         avatar: "/images/people/client-3.jpg",
@@ -474,7 +492,7 @@ export const siteConfig = {
       {
         title: "Outstanding Post-Install Support",
         quote:
-          "Even a year after commissioning, dalo's engineering team proactively checks system output and keeps our panels performing at peak efficiency.",
+          "Even a year after commissioning, Dalo's engineering team proactively checks system output and keeps our panels performing at peak efficiency.",
         name: "Tariqul Alam",
         role: "Facility Owner, Warehouse Client",
         avatar: "/images/people/client-4.jpg",
@@ -496,7 +514,7 @@ export const siteConfig = {
       "Everything you need to know about solar efficiency, installation timelines, battery storage, and long-term maintenance.",
     supportCard: {
       title: "Have More Questions? We're Here To Help",
-      text: "Speak directly with a certified dalo solar engineer for a custom roof and savings estimate.",
+      text: "Speak directly with a certified Dalo solar engineer for a custom roof and savings estimate.",
       ctaLabel: "See All Questions",
       href: "/faqs",
     },
@@ -507,7 +525,7 @@ export const siteConfig = {
           "Solar panels capture sunlight using photovoltaic (PV) cells and convert it into direct current (DC) electricity. A smart inverter then converts DC into alternating current (AC) power to run your home or business appliances seamlessly.",
       },
       {
-        question: "How much can I save by switching to dalo solar?",
+        question: "How much can I save by switching to Dalo solar?",
         answer:
           "Most residential and commercial customers reduce their electricity bills by 40% to 70% immediately, with full system payback typically achieved within 4 to 6 years—followed by decades of virtually free clean power.",
       },
@@ -524,7 +542,7 @@ export const siteConfig = {
       {
         question: "Does solar work during cloudy days or at night?",
         answer:
-          "Panels still generate electricity on overcast days from diffused sunlight. At night, your property automatically draws stored power from a dalo lithium battery or seamlessly uses utility grid credits via net-metering.",
+          "Panels still generate electricity on overcast days from diffused sunlight. At night, your property automatically draws stored power from a Dalo lithium battery or seamlessly uses utility grid credits via net-metering.",
       },
     ],
   },
@@ -567,7 +585,7 @@ export const siteConfig = {
 
   footer: {
     aboutText:
-      "dalo is a clean-energy engineering company delivering smart, high-efficiency solar installations and battery storage for homes, businesses, and industries.",
+      "Dalo is a clean-energy engineering company delivering smart, high-efficiency solar installations and battery storage for homes, businesses, and industries.",
     quickLinks: [
       { label: "Home", href: "/" },
       { label: "About Us", href: "/about" },
@@ -587,7 +605,7 @@ export const siteConfig = {
     newsletter: {
       title: "Subscribe To Newsletter",
       description:
-        "Get clean energy insights, solar savings tips, and dalo project updates straight to your inbox.",
+        "Get clean energy insights, solar savings tips, and Dalo project updates straight to your inbox.",
       placeholder: "Enter Email Address *",
     },
   },

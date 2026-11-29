@@ -238,7 +238,7 @@ export function Footer() {
                 </div>
                 {subscribed && (
                   <p className="mt-3 text-xs font-medium text-[var(--brand-accent)]">
-                    Thanks for subscribing to dalo updates!
+                    Thanks for subscribing to Dalo updates!
                   </p>
                 )}
               </form>

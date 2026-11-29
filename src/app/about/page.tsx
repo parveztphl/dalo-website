@@ -13,7 +13,7 @@ import { FaqSection } from "@/components/FaqSection";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Learn about dalo's certified solar engineering team, mission, vision, and 25+ years of combined clean energy expertise.",
+    "Learn about Dalo's certified solar engineering team, mission, vision, and 25+ years of combined clean energy expertise.",
 };
 
 export default function AboutPage() {
@@ -36,7 +36,7 @@ export default function AboutPage() {
                 <div className="image-shine relative col-span-7 aspect-[3/4] overflow-hidden rounded-[24px]">
                   <Image
                     src="/images/people/engineers-inspecting.jpg"
-                    alt="dalo Asian solar engineers inspecting rooftop panels"
+                    alt="Dalo Asian solar engineers inspecting rooftop panels"
                     fill
                     sizes="(max-width: 1024px) 60vw, 30vw"
                     className="object-cover"
@@ -54,7 +54,7 @@ export default function AboutPage() {
                   <div className="image-shine relative flex-1 min-h-[180px] overflow-hidden rounded-[22px]">
                     <Image
                       src="/images/people/about-solar-team.jpg"
-                      alt="dalo Asian female solar engineer holding blueprints"
+                      alt="Dalo Asian female solar engineer holding blueprints"
                       fill
                       sizes="(max-width: 1024px) 40vw, 20vw"
                       className="object-cover"
@@ -71,7 +71,7 @@ export default function AboutPage() {
                 Turning your clean energy vision into lasting reality
               </h2>
               <p className="mt-4 text-sm leading-relaxed text-[var(--brand-muted)] sm:text-base">
-                dalo was founded to make high-efficiency solar power reliable,
+                Dalo was founded to make high-efficiency solar power reliable,
                 affordable, and transparent. From single-family rooftops to
                 megawatt-scale industrial factories, our in-house engineers
                 handle every audit, design, permit, and maintenance visit.
@@ -158,7 +158,7 @@ export default function AboutPage() {
             <div>
               <SectionEyebrow text="Our Team" />
               <h2 className="mt-4 font-display text-3xl font-semibold text-[var(--brand-primary)] sm:text-4xl">
-                Meet the engineers behind dalo
+                Meet the engineers behind Dalo
               </h2>
             </div>
             <Link

@@ -51,7 +51,7 @@ export function AboutSection() {
                     >
                       <Image
                         src={src}
-                        alt={`dalo customer ${idx + 1}`}
+                        alt={`Dalo customer ${idx + 1}`}
                         fill
                         sizes="40px"
                         className="object-cover"

@@ -18,7 +18,7 @@ import { FaqSection } from "@/components/FaqSection";
 export const metadata: Metadata = {
   title: "Our Services",
   description:
-    "Explore dalo's full range of residential, commercial, industrial solar installations, hybrid battery storage, and O&M maintenance.",
+    "Explore Dalo's full range of residential, commercial, industrial solar installations, hybrid battery storage, and O&M maintenance.",
 };
 
 const iconMap = {

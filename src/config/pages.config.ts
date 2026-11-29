@@ -81,7 +81,7 @@ export const pagesConfig = {
         "https://images.unsplash.com/photo-1558449028-b53a39d100fc?auto=format&fit=crop&w=900&q=80",
       alt: "Modern residential rooftop with high-efficiency solar panels",
       overview:
-        "Our residential solar systems are custom-modeled for your roof geometry, local irradiance, and household load profile. Using tier-1 monocrystalline panels and smart micro-inverters, dalo delivers clean daytime power and seamless net-metering.",
+        "Our residential solar systems are custom-modeled for your roof geometry, local irradiance, and household load profile. Using tier-1 monocrystalline panels and smart micro-inverters, Dalo delivers clean daytime power and seamless net-metering.",
       whatWeOffer: [
         "3D roof shading & annual yield simulation",
         "Tier-1 monocrystalline panels with 25-year performance warranty",
@@ -123,7 +123,7 @@ export const pagesConfig = {
         "https://images.unsplash.com/photo-1497440001374-f26997328c1b?auto=format&fit=crop&w=900&q=80",
       alt: "Commercial building rooftop solar array",
       overview:
-        "Commercial facilities consume peak electricity during daylight hours—making solar the highest-ROI infrastructure upgrade available. dalo engineers turnkey rooftop and carport arrays with minimal operational disruption.",
+        "Commercial facilities consume peak electricity during daylight hours—making solar the highest-ROI infrastructure upgrade available. Dalo engineers turnkey rooftop and carport arrays with minimal operational disruption.",
       whatWeOffer: [
         "Commercial load profiling & peak-shaving design",
         "Zero-penetration ballasted flat-roof racking systems",
@@ -151,7 +151,7 @@ export const pagesConfig = {
         {
           question: "Do you handle utility approvals?",
           answer:
-            "Yes, dalo manages all engineering drawings, safety inspections, and utility synchronization permits end to end.",
+            "Yes, Dalo manages all engineering drawings, safety inspections, and utility synchronization permits end to end.",
         },
       ],
     },
@@ -165,7 +165,7 @@ export const pagesConfig = {
         "https://images.unsplash.com/photo-1466611653911-95081537e5b7?auto=format&fit=crop&w=900&q=80",
       alt: "Large-scale industrial solar power plant",
       overview:
-        "Built for factories, garment parks, cold storage, and logistics hubs, dalo's megawatt-scale EPC division delivers high-availability solar power integrated cleanly with grid and diesel generator controllers.",
+        "Built for factories, garment parks, cold storage, and logistics hubs, Dalo's megawatt-scale EPC division delivers high-availability solar power integrated cleanly with grid and diesel generator controllers.",
       whatWeOffer: [
         "MW-scale rooftop & ground-mount solar EPC",
         "PV-DG (Solar + Diesel Generator) fuel-saver synchronization",
@@ -202,7 +202,7 @@ export const pagesConfig = {
         "https://images.unsplash.com/photo-1559302504-64aae6ca6b6d?auto=format&fit=crop&w=900&q=80",
       alt: "Modern solar battery storage and inverter technology",
       overview:
-        "Store excess daytime sunshine and power your property through the night or unexpected utility blackouts. dalo installs ultra-safe LFP battery banks with millisecond automatic switchover.",
+        "Store excess daytime sunshine and power your property through the night or unexpected utility blackouts. Dalo installs ultra-safe LFP battery banks with millisecond automatic switchover.",
       whatWeOffer: [
         "Modular 10 kWh to 500 kWh LFP battery banks",
         "Sub-20ms seamless backup switchover for sensitive electronics",
@@ -273,9 +273,9 @@ export const pagesConfig = {
         "Proactive O&M inspections, thermal imaging, panel cleaning, and inverter diagnostics to keep output at peak.",
       icon: "wrench",
       image: "/images/people/solar-installers.jpg",
-      alt: "dalo Asian solar technicians performing system maintenance",
+      alt: "Dalo Asian solar technicians performing system maintenance",
       overview:
-        "Dust, bird droppings, and loose connectors can silently reduce solar generation by 15%–25%. dalo's O&M specialists keep residential and commercial arrays operating at factory-rated efficiency year-round.",
+        "Dust, bird droppings, and loose connectors can silently reduce solar generation by 15%–25%. Dalo's O&M specialists keep residential and commercial arrays operating at factory-rated efficiency year-round.",
       whatWeOffer: [
         "Scheduled deionized-water panel cleaning",
         "Infrared thermal hotspot & string voltage diagnostics",
@@ -317,7 +317,7 @@ export const pagesConfig = {
         "https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=900&q=80",
       alt: "2.4 MW industrial textile rooftop solar installation",
       overview:
-        "dalo engineered and commissioned a 2.4 MWp rooftop solar plant across three manufacturing sheds, cutting daytime grid and diesel expenditure by 52% while offsetting 2,100 tons of CO₂ annually.",
+        "Dalo engineered and commissioned a 2.4 MWp rooftop solar plant across three manufacturing sheds, cutting daytime grid and diesel expenditure by 52% while offsetting 2,100 tons of CO₂ annually.",
       challenges:
         "The factory operated 24/7 with corrugated metal roofing that required zero-leakage non-penetrating clamps and seamless PV-DG synchronization with four existing backup generators.",
       solution:
@@ -351,7 +351,7 @@ export const pagesConfig = {
       challenges:
         "Limited roof area meant we needed bifacial panels and elevated carport steel structures to hit the campus's net-zero daytime goal.",
       solution:
-        "dalo integrated high-efficiency bifacial N-type modules over the parking deck, generating 14% extra reflected yield while keeping parked vehicles cool.",
+        "Dalo integrated high-efficiency bifacial N-type modules over the parking deck, generating 14% extra reflected yield while keeping parked vehicles cool.",
       metrics: [
         { label: "EV Charger Solar Supply", percentage: 90 },
         { label: "Campus Daytime Energy", percentage: 78 },
@@ -409,7 +409,7 @@ export const pagesConfig = {
       challenges:
         "High compressor startup surges and strict temperature stability required instantaneous backup power.",
       solution:
-        "dalo paired high-surge hybrid inverters with industrial LFP racks to stabilize voltage and slash diesel bills.",
+        "Dalo paired high-surge hybrid inverters with industrial LFP racks to stabilize voltage and slash diesel bills.",
       metrics: [
         { label: "Temperature Uptime", percentage: 100 },
         { label: "Diesel Cost Reduction", percentage: 68 },
@@ -466,7 +466,7 @@ export const pagesConfig = {
       challenges:
         "Medical equipment cannot tolerate even brief power dips during utility grid transfers.",
       solution:
-        "dalo engineered an online double-conversion hybrid microgrid providing clean sine-wave power 24/7.",
+        "Dalo engineered an online double-conversion hybrid microgrid providing clean sine-wave power 24/7.",
       metrics: [
         { label: "Power Quality Compliance", percentage: 100 },
         { label: "Daytime Energy Savings", percentage: 64 },
@@ -490,7 +490,7 @@ export const pagesConfig = {
       email: "tanvir@dalo.energy",
       phone: "+1 (800) 555-0194",
       experience: "16+ Years in Renewable Energy",
-      bio: "Tanvir founded dalo with a clear mission: make tier-1 solar engineering accessible, transparent, and financially compelling for every homeowner and industrial leader across the region.",
+      bio: "Tanvir founded Dalo with a clear mission: make tier-1 solar engineering accessible, transparent, and financially compelling for every homeowner and industrial leader across the region.",
       expertise: [
         { label: "Utility & Commercial EPC Strategy", percentage: 96 },
         { label: "Clean Energy Project Financing", percentage: 92 },
@@ -514,7 +514,7 @@ export const pagesConfig = {
       email: "farhana@dalo.energy",
       phone: "+1 (800) 555-0195",
       experience: "12+ Years in Photovoltaic Systems",
-      bio: "Farhana oversees electrical engineering, 3D irradiance modeling, and safety compliance for every dalo installation—ensuring real-world generation consistently outperforms projections.",
+      bio: "Farhana oversees electrical engineering, 3D irradiance modeling, and safety compliance for every Dalo installation—ensuring real-world generation consistently outperforms projections.",
       expertise: [
         { label: "PVsyst Yield & Shading Simulation", percentage: 98 },
         { label: "Hybrid Microgrid & LFP Storage", percentage: 94 },
@@ -538,7 +538,7 @@ export const pagesConfig = {
       email: "rafiqul@dalo.energy",
       phone: "+1 (800) 555-0196",
       experience: "14+ Years in EPC Operations",
-      bio: "Rafiqul leads dalo's field execution, supply chain logistics, and quality assurance teams so every residential and megawatt-scale site finishes on schedule and on budget.",
+      bio: "Rafiqul leads Dalo's field execution, supply chain logistics, and quality assurance teams so every residential and megawatt-scale site finishes on schedule and on budget.",
       expertise: [
         { label: "Turnkey EPC Project Management", percentage: 95 },
         { label: "Zero-Downtime Industrial Rollouts", percentage: 93 },
@@ -547,7 +547,7 @@ export const pagesConfig = {
       achievements: [
         "98.4% on-time project handover record across 450+ sites",
         "Zero lost-time safety incidents over 5 consecutive years",
-        "Built dalo's nationwide rapid-response O&M network",
+        "Built Dalo's nationwide rapid-response O&M network",
       ],
       socials: [
         { label: "LinkedIn", href: "#footer" },
@@ -562,14 +562,14 @@ export const pagesConfig = {
       email: "meilin@dalo.energy",
       phone: "+1 (800) 555-0197",
       experience: "10+ Years in Smart Grid Architecture",
-      bio: "Mei-Lin specializes in hybrid battery storage, EV charging integration, and smart SCADA telemetry that gives dalo clients complete visibility into every kilowatt-hour.",
+      bio: "Mei-Lin specializes in hybrid battery storage, EV charging integration, and smart SCADA telemetry that gives Dalo clients complete visibility into every kilowatt-hour.",
       expertise: [
         { label: "Lithium Battery & BMS Design", percentage: 96 },
         { label: "SCADA & IoT Energy Analytics", percentage: 95 },
         { label: "Commercial Load Optimization", percentage: 90 },
       ],
       achievements: [
-        "Architected dalo's real-time mobile energy monitoring platform",
+        "Architected Dalo's real-time mobile energy monitoring platform",
         "Delivered 20+ commercial solar + EV carport microgrids",
         "M.Sc. in Sustainable Electrical Power Systems",
       ],
@@ -586,7 +586,7 @@ export const pagesConfig = {
       email: "mehedi@dalo.energy",
       phone: "+1 (800) 555-0198",
       experience: "9+ Years in Field Installation",
-      bio: "Mehedi trains and leads dalo's certified installation crews, guaranteeing spotless workmanship, weatherproof roof mounting, and thorough grid commissioning on every site.",
+      bio: "Mehedi trains and leads Dalo's certified installation crews, guaranteeing spotless workmanship, weatherproof roof mounting, and thorough grid commissioning on every site.",
       expertise: [
         { label: "Structural Mounting & Waterproofing", percentage: 97 },
         { label: "Inverter Commissioning & Testing", percentage: 95 },
@@ -594,7 +594,7 @@ export const pagesConfig = {
       ],
       achievements: [
         "Personally commissioned over 300 residential & commercial sites",
-        "Lead instructor for dalo's certified technician academy",
+        "Lead instructor for Dalo's certified technician academy",
         "Maintains a 4.9/5 homeowner handover satisfaction score",
       ],
       socials: [
@@ -618,7 +618,7 @@ export const pagesConfig = {
       ],
       achievements: [
         "Helped 2,800+ clients transition smoothly to clean solar energy",
-        "Designed dalo's transparent 30-day savings audit framework",
+        "Designed Dalo's transparent 30-day savings audit framework",
         "Spearheads community clean-energy education workshops",
       ],
       socials: [
@@ -731,7 +731,7 @@ export const pagesConfig = {
       bulletPoints: [
         "Export excess daytime energy automatically",
         "Offset nighttime and cloudy-day grid usage",
-        "dalo handles the entire utility application and meter swap",
+        "Dalo handles the entire utility application and meter swap",
       ],
       tags: ["Net-Metering", "Solar Savings", "Grid Policy"],
     },
@@ -755,7 +755,7 @@ export const pagesConfig = {
       bulletPoints: [
         "Clean panels early morning or late evening when glass is cool",
         "Avoid harsh chemicals that strip anti-reflective coatings",
-        "Check inverter alerts monthly via the dalo mobile app",
+        "Check inverter alerts monthly via the Dalo mobile app",
       ],
       tags: ["Maintenance", "O&M", "Solar Efficiency"],
     },
@@ -789,7 +789,7 @@ export const pagesConfig = {
   gallery: [
     {
       src: "/images/people/engineers-inspecting.jpg",
-      alt: "dalo Asian solar engineers inspecting rooftop array",
+      alt: "Dalo Asian solar engineers inspecting rooftop array",
       caption: "Field Engineering Quality Audit",
     },
     {
@@ -799,7 +799,7 @@ export const pagesConfig = {
     },
     {
       src: "/images/people/solar-installers.jpg",
-      alt: "dalo Asian technicians mounting solar panels",
+      alt: "Dalo Asian technicians mounting solar panels",
       caption: "Precision Panel Mounting",
     },
     {
@@ -809,7 +809,7 @@ export const pagesConfig = {
     },
     {
       src: "/images/people/about-solar-team.jpg",
-      alt: "dalo Asian female project engineer at solar plant",
+      alt: "Dalo Asian female project engineer at solar plant",
       caption: "Commercial Commissioning",
     },
     {
@@ -819,7 +819,7 @@ export const pagesConfig = {
     },
     {
       src: "/images/people/site-assessment.jpg",
-      alt: "dalo Asian engineer performing digital site assessment",
+      alt: "Dalo Asian engineer performing digital site assessment",
       caption: "3D Digital Site Assessment",
     },
     {
@@ -843,7 +843,7 @@ export const pagesConfig = {
       embedUrl: "https://www.youtube.com/embed/1kUE0BZtTRc?autoplay=1",
     },
     {
-      title: "How dalo Engineers Design Zero-Leakage Rooftop Arrays",
+      title: "How Dalo Engineers Design Zero-Leakage Rooftop Arrays",
       duration: "04:12",
       thumbnail: "/images/people/engineers-inspecting.jpg",
       embedUrl: "https://www.youtube.com/embed/1kUE0BZtTRc?autoplay=1",
@@ -870,7 +870,7 @@ export const pagesConfig = {
       embedUrl: "https://www.youtube.com/embed/1kUE0BZtTRc?autoplay=1",
     },
     {
-      title: "Meet the dalo Field Engineering & O&M Team",
+      title: "Meet the Dalo Field Engineering & O&M Team",
       duration: "02:40",
       thumbnail: "/images/people/solar-installers.jpg",
       embedUrl: "https://www.youtube.com/embed/1kUE0BZtTRc?autoplay=1",
@@ -893,7 +893,7 @@ export const pagesConfig = {
             "Yes. Modern monocrystalline panels still harvest diffused daylight on overcast days, while hybrid batteries or net-metering keep your power completely uninterrupted.",
         },
         {
-          question: "How long do dalo solar panels last?",
+          question: "How long do Dalo solar panels last?",
           answer:
             "Tier-1 solar panels carry a 25-year linear performance warranty and typically keep generating clean electricity for 30+ years.",
         },
@@ -916,7 +916,7 @@ export const pagesConfig = {
         {
           question: "Do you handle utility net-metering approvals?",
           answer:
-            "Yes—dalo manages all engineering drawings, safety documentation, and utility bi-directional meter approvals on your behalf.",
+            "Yes—Dalo manages all engineering drawings, safety documentation, and utility bi-directional meter approvals on your behalf.",
         },
       ],
     },
@@ -948,7 +948,7 @@ export const pagesConfig = {
         {
           question: "How do I track my daily solar generation?",
           answer:
-            "Every dalo system includes a live mobile and web monitoring dashboard showing real-time kW generation, battery level, and monthly savings.",
+            "Every Dalo system includes a live mobile and web monitoring dashboard showing real-time kW generation, battery level, and monthly savings.",
         },
       ],
     },
@@ -956,6 +956,6 @@ export const pagesConfig = {
 
   contact: {
     mapEmbedUrl:
-      "https://www.google.com/maps?q=12+Kemal+Ataturk+Ave,+Dhaka+1212&z=17&output=embed",
+      "https://www.google.com/maps?q=QCV6%2BJX+Dhaka&z=16&output=embed",
   },
 } as const;

@@ -10,7 +10,7 @@ interface ContactFormCardProps {
 
 export function ContactFormCard({
   heading = "Get In Touch",
-  subtitle = "Fill out the form below and a certified dalo solar engineer will respond within 24 hours.",
+  subtitle = "Fill out the form below and a certified Dalo solar engineer will respond within 24 hours.",
 }: ContactFormCardProps) {
   const [submitted, setSubmitted] = useState(false);
 
@@ -36,7 +36,7 @@ export function ContactFormCard({
             Message Received!
           </h3>
           <p className="mt-1.5 text-sm text-[var(--brand-muted)]">
-            Thank you for reaching out to dalo. Our solar advisory team will
+            Thank you for reaching out to Dalo. Our solar advisory team will
             contact you shortly.
           </p>
           <button

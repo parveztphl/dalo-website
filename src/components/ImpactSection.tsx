@@ -85,7 +85,7 @@ export function ImpactSection() {
               <div className="relative aspect-[16/9] w-full">
                 <Image
                   src="/images/sections/world-map.png"
-                  alt="dalo global solar installation footprint across continents"
+                  alt="Dalo global solar installation footprint across continents"
                   fill
                   unoptimized
                   sizes="(max-width: 1024px) 100vw, 58vw"

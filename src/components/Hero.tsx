@@ -248,7 +248,7 @@ export function Hero() {
         <div
           role="dialog"
           aria-modal="true"
-          aria-label="dalo Solar Story Video"
+          aria-label="Dalo Solar Story Video"
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 backdrop-blur-sm"
           onClick={() => setVideoOpen(false)}
         >
@@ -267,7 +267,7 @@ export function Hero() {
             <div className="aspect-video w-full">
               <iframe
                 src={hero.videoCta.youtubeEmbedUrl}
-                title="dalo Solar Company Story"
+                title="Dalo Solar Company Story"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
                 className="h-full w-full border-0"

@@ -10,7 +10,7 @@ import { EcoWatermarkBg } from "@/components/EcoWatermarkBg";
 export const metadata: Metadata = {
   title: "Our Team",
   description:
-    "Meet dalo's certified solar engineers, project directors, and clean-energy advisors.",
+    "Meet Dalo's certified solar engineers, project directors, and clean-energy advisors.",
 };
 
 function TeamSocialIcon({ label }: { label: string }) {
@@ -45,7 +45,7 @@ export default function TeamPage() {
           <div className="mx-auto max-w-2xl text-center">
             <SectionEyebrow text="Certified Solar Experts" />
             <h2 className="mt-4 font-display text-3xl leading-[1.18] font-semibold tracking-tight text-[var(--brand-primary)] sm:text-4xl lg:text-[44px]">
-              Meet the engineers &amp; leaders powering dalo
+              Meet the engineers &amp; leaders powering Dalo
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-[var(--brand-muted)] sm:text-base">
               Every residential rooftop and megawatt industrial plant is designed,

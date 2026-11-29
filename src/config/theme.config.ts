@@ -1,12 +1,12 @@
 /**
  * GLOBAL THEME & BRAND CONFIGURATION
  * ----------------------------------
- * Synced with the official 'dalo' brand logo palette (Deep Royal Navy + Solar Gold).
+ * Synced with the official 'Dalo' brand logo palette (Deep Royal Navy + Solar Gold).
  * Update any color or logo path here and the entire website updates automatically.
  */
 
 export const themeConfig = {
-  brandName: "dalo",
+  brandName: "Dalo",
   brandSuffix: "",
 
   logo: {
@@ -15,13 +15,13 @@ export const themeConfig = {
     darkBgSrc: "/images/brand/logo-light.png",
     width: 140,
     height: 64,
-    alt: "dalo Solar Energy Logo",
+    alt: "Dalo Solar Energy Logo",
   },
 
   colors: {
-    /** Official dalo Deep Royal Navy — headings, dark highlight cards, footer */
+    /** Official Dalo Deep Royal Navy — headings, dark highlight cards, footer */
     primary: "#00255B",
-    /** Official dalo Solar Gold / Amber — CTAs, badges, icons, progress bars, stars */
+    /** Official Dalo Solar Gold / Amber — CTAs, badges, icons, progress bars, stars */
     accent: "#D98C2B",
     /** Deeper Solar Gold for hover states */
     accentHover: "#BC7721",
@@ -29,7 +29,7 @@ export const themeConfig = {
     accentSoft: "rgba(217, 140, 43, 0.14)",
     /** Pure white canvas */
     background: "#FFFFFF",
-    /** Soft cool blue-tinted surface matching dalo Deep Navy */
+    /** Soft cool blue-tinted surface matching Dalo Deep Navy */
     surface: "#F4F7FB",
     /** Neutral body copy */
     textMuted: "#68707C",

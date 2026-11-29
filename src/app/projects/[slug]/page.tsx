@@ -70,10 +70,10 @@ export default async function ProjectDetailPage({
     {
       question: "What warranty and post-commissioning O&M support is included?",
       answer:
-        "Every dalo project carries a 25-year linear panel performance warranty, 5–10 year inverter coverage, and proactive scheduled cleaning plus remote performance diagnostics.",
+        "Every Dalo project carries a 25-year linear panel performance warranty, 5–10 year inverter coverage, and proactive scheduled cleaning plus remote performance diagnostics.",
     },
     {
-      question: "Can dalo design a similar solar system for our facility?",
+      question: "Can Dalo design a similar solar system for our facility?",
       answer:
         "Yes. Share your recent electricity bills and site location through our Contact page, and our engineers will prepare a free custom yield simulation and financial ROI proposal.",
     },
@@ -168,7 +168,7 @@ export default async function ProjectDetailPage({
                 </p>
                 <p className="mt-3 text-sm leading-relaxed text-[var(--brand-muted)] sm:text-base">
                   From initial structural load verification and electrical single-line
-                  diagrams to grid synchronization and staff handover training, dalo
+                  diagrams to grid synchronization and staff handover training, Dalo
                   executed the complete EPC scope under strict IEC safety compliance
                   and transparent milestone reporting.
                 </p>
@@ -197,7 +197,7 @@ export default async function ProjectDetailPage({
                 <div className="image-shine relative aspect-[4/3] overflow-hidden rounded-[22px]">
                   <Image
                     src="/images/people/engineers-inspecting.jpg"
-                    alt="dalo engineers inspecting installed solar panels"
+                    alt="Dalo engineers inspecting installed solar panels"
                     fill
                     sizes="(max-width: 640px) 100vw, 33vw"
                     className="object-cover"
@@ -206,7 +206,7 @@ export default async function ProjectDetailPage({
                 <div className="image-shine relative aspect-[4/3] overflow-hidden rounded-[22px]">
                   <Image
                     src="/images/people/solar-installers.jpg"
-                    alt="dalo certified technicians mounting photovoltaic panels"
+                    alt="Dalo certified technicians mounting photovoltaic panels"
                     fill
                     sizes="(max-width: 640px) 100vw, 33vw"
                     className="object-cover"
@@ -274,7 +274,7 @@ export default async function ProjectDetailPage({
                 Related Solar Projects
               </h2>
               <p className="mt-1.5 text-sm text-[var(--brand-muted)]">
-                Explore more turnkey clean-energy deployments delivered by dalo.
+                Explore more turnkey clean-energy deployments delivered by Dalo.
               </p>
             </div>
             <Link

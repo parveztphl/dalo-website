@@ -8,7 +8,7 @@ import { FaqSection } from "@/components/FaqSection";
 export const metadata: Metadata = {
   title: "Testimonials",
   description:
-    "Read verified reviews from residential, commercial, and industrial solar customers powered by dalo.",
+    "Read verified reviews from residential, commercial, and industrial solar customers powered by Dalo.",
 };
 
 const extraReviews = [
@@ -16,7 +16,7 @@ const extraReviews = [
   {
     title: "Fastest Payback We Have Seen",
     quote:
-      "dalo's engineering accuracy was spot-on. Our textile shed rooftop array generated 6% above the initial PVsyst projection in its very first quarter.",
+      "Dalo's engineering accuracy was spot-on. Our textile shed rooftop array generated 6% above the initial PVsyst projection in its very first quarter.",
     name: "Kamrul Hasan",
     role: "Managing Director, Apparel Exporter",
     avatar: "/images/people/team-1.jpg",
@@ -24,7 +24,7 @@ const extraReviews = [
   {
     title: "Clean, Silent Backup Power",
     quote:
-      "Switching from our noisy generator to dalo's hybrid solar + lithium battery system transformed our clinic's daytime and emergency reliability.",
+      "Switching from our noisy generator to Dalo's hybrid solar + lithium battery system transformed our clinic's daytime and emergency reliability.",
     name: "Dr. Samira Rahman",
     role: "Clinic Director, Healthcare Client",
     avatar: "/images/people/team-6.jpg",

@@ -7,7 +7,7 @@ import { FaqSection } from "@/components/FaqSection";
 export const metadata: Metadata = {
   title: "Pricing Plans",
   description:
-    "Compare flexible monthly and turnkey solar plans from dalo designed for maximum home and business savings.",
+    "Compare flexible monthly and turnkey solar plans from Dalo designed for maximum home and business savings.",
 };
 
 export default function PricingPage() {

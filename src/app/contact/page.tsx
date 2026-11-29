@@ -9,7 +9,7 @@ import { ContactFormCard } from "@/components/ContactFormCard";
 export const metadata: Metadata = {
   title: "Contact Us",
   description:
-    "Get in touch with dalo for a free residential, commercial, or industrial solar consultation and savings quote.",
+    "Get in touch with Dalo for a free residential, commercial, or industrial solar consultation and savings quote.",
 };
 
 export default function ContactPage() {
@@ -112,7 +112,7 @@ export default function ContactPage() {
           <div className="mt-10 overflow-hidden rounded-[28px] border border-[var(--brand-border-light)] bg-white shadow-sm">
             <iframe
               src={pagesConfig.contact.mapEmbedUrl}
-              title="dalo Solar Headquarters Location Map"
+              title="Dalo Solar Headquarters Location Map"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               className="h-[400px] w-full border-0 sm:h-[480px] lg:h-[560px]"

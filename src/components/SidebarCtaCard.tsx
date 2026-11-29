@@ -16,7 +16,7 @@ export function SidebarCtaCard() {
         Need Expert Solar Advice?
       </h3>
       <p className="mt-2.5 text-sm leading-relaxed text-white/75">
-        Talk to a certified dalo engineer for a free roof assessment, ROI
+        Talk to a certified Dalo engineer for a free roof assessment, ROI
         calculation, and custom quotation.
       </p>
 

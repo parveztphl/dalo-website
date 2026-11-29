@@ -103,3 +103,23 @@ h4,
   transition: background-color 5000s ease-in-out 0s;
   caret-color: #ffffff;
 }
+
+/* Smooth infinite marquee for technology partners strip */
+@keyframes daloMarquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: daloMarquee 28s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}

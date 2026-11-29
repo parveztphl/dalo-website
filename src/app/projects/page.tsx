@@ -6,7 +6,7 @@ import { ProjectListClient } from "@/components/ProjectListClient";
 export const metadata: Metadata = {
   title: "Our Projects",
   description:
-    "Browse completed residential, commercial, and megawatt-scale industrial solar installations delivered by dalo.",
+    "Browse completed residential, commercial, and megawatt-scale industrial solar installations delivered by Dalo.",
 };
 
 export default function ProjectsPage() {

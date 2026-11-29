@@ -20,7 +20,7 @@ export async function generateMetadata({
   if (!member) return { title: "Team Member Not Found" };
   return {
     title: member.name,
-    description: `${member.name} — ${member.role} at dalo Solar.`,
+    description: `${member.name} — ${member.role} at Dalo Solar.`,
   };
 }
 

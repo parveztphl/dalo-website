@@ -8,7 +8,7 @@ interface BrandLogoProps {
 }
 
 /**
- * Renders the dummy 'dalo.' SVG logo by default.
+ * Renders the dummy 'Dalo.' SVG logo by default.
  * When you're ready to swap in your real brand logo, drop it in
  * /public/images/brand/ and set `themeConfig.logo.mode = "image"`.
  */

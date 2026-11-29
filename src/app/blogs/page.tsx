@@ -6,7 +6,7 @@ import { BlogListClient } from "@/components/BlogListClient";
 export const metadata: Metadata = {
   title: "Latest Blogs",
   description:
-    "Read solar industry insights, rooftop sizing guides, battery storage trends, and maintenance tips from dalo.",
+    "Read solar industry insights, rooftop sizing guides, battery storage trends, and maintenance tips from Dalo.",
 };
 
 export default function BlogsPage() {
