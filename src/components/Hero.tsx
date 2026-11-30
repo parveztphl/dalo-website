@@ -155,7 +155,7 @@ export function Hero() {
     <section
       ref={sectionRef}
       id="home"
-      className="relative flex flex-col justify-between overflow-hidden bg-white pt-8 sm:pt-10 lg:pt-12"
+      className="relative flex flex-col justify-between overflow-hidden bg-white pt-6 sm:pt-10 lg:pt-12"
     >
       {/* LAYER 1: Independent Parallax Background (Wind Turbines + Skyline + Solar Deck) */}
       <div
@@ -174,7 +174,7 @@ export function Hero() {
           className="object-cover object-bottom"
         />
         {/* Crisp White Top Fade for Headline & CTA legibility */}
-        <div className="absolute inset-x-0 top-0 h-[52%] bg-gradient-to-b from-white via-white/90 to-transparent sm:h-[48%]" />
+        <div className="absolute inset-x-0 top-0 h-[62%] bg-gradient-to-b from-white via-white/95 to-transparent sm:h-[48%]" />
       </div>
 
       {/* Centered Editorial Headline + Dual CTA */}
@@ -202,10 +202,10 @@ export function Hero() {
           </p>
 
           {/* Dual CTA Row */}
-          <div className="mt-6 flex flex-col items-center justify-center gap-4 sm:flex-row sm:gap-6 lg:mt-7">
+          <div className="mt-5 flex flex-col items-center justify-center gap-3.5 sm:mt-6 sm:flex-row sm:gap-6 lg:mt-7">
             <Link
               href={hero.primaryCta.href}
-              className="group inline-flex w-full items-center justify-center gap-2 rounded-lg bg-[var(--brand-accent)] px-7 py-3.5 text-sm font-semibold text-white shadow-sm transition-all duration-300 hover:bg-[var(--brand-accent-hover)] hover:shadow-md sm:w-auto sm:text-[15px]"
+              className="group inline-flex w-auto items-center justify-center gap-2 rounded-lg bg-[var(--brand-accent)] px-7 py-3 text-sm font-semibold text-white shadow-sm transition-all duration-300 hover:bg-[var(--brand-accent-hover)] hover:shadow-md sm:py-3.5 sm:text-[15px]"
             >
               <span>{hero.primaryCta.label}</span>
               <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -226,10 +226,10 @@ export function Hero() {
       </div>
 
       {/* LAYER 2: Independent Foreground Asian Engineers Cutout Anchored Flush to Bottom */}
-      <div className="relative z-10 mx-auto mt-6 -mb-8 flex w-full max-w-[680px] justify-center px-4 sm:mt-8 lg:mt-10">
+      <div className="relative z-10 mx-auto mt-5 -mb-5 flex w-full max-w-[680px] justify-center px-4 sm:mt-8 sm:-mb-8 lg:mt-10">
         <div
           ref={fgLayerRef}
-          className="relative aspect-[4/3] w-full max-w-[360px] will-change-transform sm:max-w-[460px] lg:max-w-[560px] xl:max-w-[600px]"
+          className="relative aspect-[4/3] w-full max-w-[310px] will-change-transform sm:max-w-[460px] lg:max-w-[560px] xl:max-w-[600px]"
         >
           <Image
             src={hero.heroEngineers.src}

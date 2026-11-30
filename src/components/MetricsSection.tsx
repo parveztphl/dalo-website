@@ -112,25 +112,25 @@ export function MetricsSection() {
 
         {/* 50/50 Split: 2x2 Metric Bento Grid + Full-Height Solar Photo */}
         <div className="mt-10 grid grid-cols-1 gap-6 lg:mt-14 lg:grid-cols-12">
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:col-span-6">
+          <div className="grid grid-cols-2 gap-3 sm:gap-5 lg:col-span-6">
             {metrics.cards.map((card) => {
               const Icon = iconMap[card.icon];
               return (
                 <div
                   key={card.title}
-                  className="flex flex-col justify-between rounded-[24px] bg-[var(--brand-surface)] p-6 transition-shadow duration-300 hover:shadow-md"
+                  className="flex flex-col justify-between rounded-[20px] bg-[var(--brand-surface)] p-4 transition-shadow duration-300 hover:shadow-md sm:rounded-[24px] sm:p-6"
                 >
                   <div>
-                    <span className="flex h-12 w-12 items-center justify-center rounded-full bg-[var(--brand-accent)] text-white">
-                      <Icon className="h-5 w-5" />
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full bg-[var(--brand-accent)] text-white sm:h-12 sm:w-12">
+                      <Icon className="h-4 w-4 sm:h-5 sm:w-5" />
                     </span>
-                    <h3 className="mt-4 font-display text-lg font-semibold text-[var(--brand-primary)]">
+                    <h3 className="mt-3 font-display text-base leading-snug font-semibold text-[var(--brand-primary)] sm:mt-4 sm:text-lg">
                       {card.title}
                     </h3>
                   </div>
 
-                  <div className="mt-7 border-t border-[var(--brand-border-light)] pt-4">
-                    <p className="font-display text-3xl font-bold text-[var(--brand-primary)] sm:text-4xl">
+                  <div className="mt-5 border-t border-[var(--brand-border-light)] pt-3 sm:mt-7 sm:pt-4">
+                    <p className="font-display text-2xl font-bold text-[var(--brand-primary)] sm:text-4xl">
                       <AnimatedCounter
                         target={card.target}
                         decimals={card.decimals}
@@ -138,7 +138,7 @@ export function MetricsSection() {
                         active={visible}
                       />
                     </p>
-                    <p className="mt-1 text-sm text-[var(--brand-muted)]">
+                    <p className="mt-1 text-xs text-[var(--brand-muted)] sm:text-sm">
                       {card.caption}
                     </p>
                   </div>

@@ -197,7 +197,7 @@ export function SolarCalculatorSection() {
           </div>
 
           {/* Right Results Dark Navy Panel */}
-          <div className="relative flex flex-col justify-between overflow-hidden rounded-[28px] bg-[var(--brand-primary)] p-6 text-white shadow-xl sm:p-8 lg:col-span-6 lg:p-10">
+          <div className="relative flex flex-col justify-between overflow-hidden rounded-[28px] bg-[var(--brand-primary)] p-5 text-white shadow-xl sm:p-8 lg:col-span-6 lg:p-10">
             <div
               aria-hidden="true"
               className="pointer-events-none absolute -top-16 -right-16 h-56 w-56 rounded-full bg-[var(--brand-accent)]/20 blur-3xl"
@@ -208,51 +208,51 @@ export function SolarCalculatorSection() {
                 Your Estimated Dalo Solar Blueprint
               </p>
 
-              <div className="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-2">
-                <div className="rounded-2xl border border-white/10 bg-white/[0.06] p-5">
-                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--brand-accent)]/20 text-[var(--brand-accent)]">
-                    <Sun className="h-5 w-5" />
+              <div className="mt-5 grid grid-cols-2 gap-3 sm:mt-6 sm:gap-4">
+                <div className="rounded-2xl border border-white/10 bg-white/[0.06] p-3.5 sm:p-5">
+                  <span className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-[var(--brand-accent)]/20 text-[var(--brand-accent)] sm:h-9 sm:w-9">
+                    <Sun className="h-4 w-4 sm:h-5 sm:w-5" />
                   </span>
-                  <p className="mt-3 text-xs text-white/70">
+                  <p className="mt-2.5 text-[11px] text-white/70 sm:mt-3 sm:text-xs">
                     Recommended Capacity
                   </p>
-                  <p className="mt-1 font-display text-2xl font-bold text-white sm:text-3xl">
+                  <p className="mt-1 font-display text-xl font-bold text-white sm:text-3xl">
                     {recommendedKw} kWp
                   </p>
                 </div>
 
-                <div className="rounded-2xl border border-white/10 bg-white/[0.06] p-5">
-                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--brand-accent)]/20 text-[var(--brand-accent)]">
-                    <Zap className="h-5 w-5" />
+                <div className="rounded-2xl border border-white/10 bg-white/[0.06] p-3.5 sm:p-5">
+                  <span className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-[var(--brand-accent)]/20 text-[var(--brand-accent)] sm:h-9 sm:w-9">
+                    <Zap className="h-4 w-4 sm:h-5 sm:w-5" />
                   </span>
-                  <p className="mt-3 text-xs text-white/70">
+                  <p className="mt-2.5 text-[11px] text-white/70 sm:mt-3 sm:text-xs">
                     Est. Monthly Savings
                   </p>
-                  <p className="mt-1 font-display text-2xl font-bold text-[var(--brand-accent)] sm:text-3xl">
+                  <p className="mt-1 font-display text-lg font-bold text-[var(--brand-accent)] sm:text-3xl">
                     {formatBdt(monthlySavings)}
                   </p>
                 </div>
 
-                <div className="rounded-2xl border border-white/10 bg-white/[0.06] p-5">
-                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--brand-accent)]/20 text-[var(--brand-accent)]">
-                    <TrendingUp className="h-5 w-5" />
+                <div className="rounded-2xl border border-white/10 bg-white/[0.06] p-3.5 sm:p-5">
+                  <span className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-[var(--brand-accent)]/20 text-[var(--brand-accent)] sm:h-9 sm:w-9">
+                    <TrendingUp className="h-4 w-4 sm:h-5 sm:w-5" />
                   </span>
-                  <p className="mt-3 text-xs text-white/70">
+                  <p className="mt-2.5 text-[11px] text-white/70 sm:mt-3 sm:text-xs">
                     Est. Annual Savings
                   </p>
-                  <p className="mt-1 font-display text-xl font-bold text-white sm:text-2xl">
+                  <p className="mt-1 font-display text-lg font-bold text-white sm:text-2xl">
                     {formatBdt(yearlySavings)}
                   </p>
                 </div>
 
-                <div className="rounded-2xl border border-[var(--brand-accent)]/40 bg-[var(--brand-accent)]/15 p-5">
-                  <span className="inline-flex h-9 w-9 items-center justify-center rounded-xl bg-[var(--brand-accent)] text-white">
-                    <Leaf className="h-5 w-5" />
+                <div className="rounded-2xl border border-[var(--brand-accent)]/40 bg-[var(--brand-accent)]/15 p-3.5 sm:p-5">
+                  <span className="inline-flex h-8 w-8 items-center justify-center rounded-xl bg-[var(--brand-accent)] text-white sm:h-9 sm:w-9">
+                    <Leaf className="h-4 w-4 sm:h-5 sm:w-5" />
                   </span>
-                  <p className="mt-3 text-xs text-white/85">
+                  <p className="mt-2.5 text-[11px] text-white/85 sm:mt-3 sm:text-xs">
                     25-Year Total Savings
                   </p>
-                  <p className="mt-1 font-display text-xl font-bold text-white sm:text-2xl">
+                  <p className="mt-1 font-display text-lg font-bold text-white sm:text-2xl">
                     {formatBdt(twentyFiveYearSavings)}
                   </p>
                 </div>

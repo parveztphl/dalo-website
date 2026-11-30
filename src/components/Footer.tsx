@@ -208,7 +208,7 @@ export function Footer() {
               </p>
 
               <form onSubmit={handleSubmit} className="mt-6">
-                <div className="flex items-center gap-3 border-b border-white/25 pb-3 focus-within:border-[var(--brand-accent)]">
+                <div className="flex items-center gap-2 rounded-full border border-white/20 bg-white/[0.06] py-1.5 pr-1.5 pl-5 transition-colors focus-within:border-[var(--brand-accent)]">
                   <input
                     id="newsletter-email"
                     name="email"
@@ -227,7 +227,7 @@ export function Footer() {
                   <button
                     type="submit"
                     aria-label="Subscribe to newsletter"
-                    className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-[var(--brand-accent)] text-white shadow-md transition-transform duration-300 hover:scale-105 hover:bg-[var(--brand-accent-hover)]"
+                    className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[var(--brand-accent)] text-white shadow-md transition-transform duration-300 hover:scale-105 hover:bg-[var(--brand-accent-hover)]"
                   >
                     {subscribed ? (
                       <Check className="h-4.5 w-4.5" />
