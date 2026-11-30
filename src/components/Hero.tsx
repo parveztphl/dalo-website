@@ -197,7 +197,7 @@ export function Hero() {
             {hero.headlineParts.afterThird}
           </h1>
 
-          <p className="mx-auto mt-4 max-w-xl text-sm leading-relaxed text-[var(--brand-muted)] sm:text-[15px] lg:max-w-2xl lg:text-base">
+          <p className="mx-auto mt-4 hidden max-w-xl text-sm leading-relaxed text-[var(--brand-muted)] sm:block sm:text-[15px] lg:max-w-2xl lg:text-base">
             {hero.subtext}
           </p>
 
